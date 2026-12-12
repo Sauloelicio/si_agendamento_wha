@@ -151,7 +151,7 @@ const heroBackgrounds = [
   },
   {
     src: '/images/salon.jpg',
-    alt: 'Profissional cuidando do cabelo em sal?o de beleza',
+    alt: 'Profissional cuidando do cabelo em salão de beleza',
     position: 'object-center',
   },
   {
@@ -372,7 +372,7 @@ export const LandingPage = () => {
               <h1 className="font-serif text-[clamp(2.6rem,7.5vw,4.9rem)] leading-[0.96] tracking-[-0.025em] text-lp-offwhite [text-wrap:balance]">
                 Seu negócio no ritmo certo.
                 <span className="mt-2 block italic text-lp-champagne">
-                  Seu cliente no horário deles.
+                  Seus clientes no horário deles.
                 </span>
               </h1>
 
@@ -380,13 +380,13 @@ export const LandingPage = () => {
                 Agendamento online simples para seus clientes e mais organização para o seu dia.
               </p>
 
-              {/* Dois bot?es principais centralizados */}
+              {/* Dois botões principais centralizados */}
               <div className="mt-10 flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row">
                 <Link
                   to="/onboarding"
                   className={cn(ctaPrimary, 'w-full min-w-[240px] sm:w-auto')}
                 >
-                  Agendar Agora
+                  Agendar agora
                   <ArrowRight
                     className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5"
                     aria-hidden="true"
@@ -396,7 +396,7 @@ export const LandingPage = () => {
                   to="/login?force=1"
                   className={cn(ctaOnDark, 'w-full min-w-[240px] sm:w-auto')}
                 >
-                  ?rea do Profissional / Entrar
+                  Área do profissional / Entrar
                 </Link>
               </div>
             </motion.div>
@@ -596,7 +596,7 @@ export const LandingPage = () => {
                   </h2>
                 </div>
                 <p className="max-w-sm text-sm leading-relaxed text-lp-offwhite/60 lg:pb-1">
-                  Recursos reais do produto para manter o dia organizado ? do cadastro do servi?o ao
+                  Recursos reais do produto para manter o dia organizado — do cadastro do serviço ao
                   acompanhamento do faturamento.
                 </p>
               </div>
@@ -641,7 +641,7 @@ export const LandingPage = () => {
                 <span className="block italic text-lp-champagne-ink">primeiro agendamento.</span>
               </h2>
               <p className="mt-5 max-w-md text-sm leading-relaxed text-lp-charcoal/65">
-                Sem instala??o, sem treinamento longo e sem conhecimento t?cnico. Voc? configura uma
+                Sem instalação, sem treinamento longo e sem conhecimento técnico. Você configura uma
                 vez e compartilha o link.
               </p>
               <Link to="/onboarding" className={cn(ctaDark, 'mt-7')}>
@@ -675,26 +675,26 @@ export const LandingPage = () => {
           </div>
         </section>
 
-        {/* Personaliza??o */}
+        {/* Personalização */}
         <section id="personalizacao" className="bg-lp-graphite py-20 text-lp-offwhite sm:py-24 lg:py-28">
           <div className="mx-auto grid max-w-[1240px] gap-12 px-5 sm:px-8 lg:grid-cols-[0.95fr_1.05fr] lg:items-center lg:gap-16">
             <MotionReveal className="min-w-0">
-              <SectionLabel tone="onDark">Personaliza??o</SectionLabel>
+              <SectionLabel tone="onDark">Personalização</SectionLabel>
               <h2 className="mt-5 font-serif text-[clamp(2.1rem,5.4vw,3.7rem)] leading-[1] tracking-[-0.02em] text-lp-offwhite">
                 A mesma agenda.
-                <span className="block italic text-lp-champagne">A identidade do seu neg?cio.</span>
+                <span className="block italic text-lp-champagne">A identidade do seu negócio.</span>
               </h2>
               <p className="mt-5 max-w-md text-sm leading-relaxed text-lp-offwhite/55">
-                O cliente reconhece o seu estabelecimento antes de escolher o hor?rio. Nome, logotipo
-                e cor de destaque fazem parte da p?gina p?blica.
+                O cliente reconhece o seu estabelecimento antes de escolher o horário. Nome, logotipo
+                e cor de destaque fazem parte da página pública.
               </p>
 
               <ul className="mt-7 space-y-3">
                 {[
                   'Logotipo e nome do estabelecimento',
-                  'Cor de destaque na p?gina p?blica',
-                  'Servi?os, dura??o e pre?os',
-                  'Endere?o e informa??es de contato',
+                  'Cor de destaque na página pública',
+                  'Serviços, duração e preços',
+                  'Endereço e informações de contato',
                 ].map((item) => (
                   <li key={item} className="flex items-start gap-2.5 text-sm text-lp-offwhite/65">
                     <span className="mt-0.5 grid h-4 w-4 shrink-0 place-items-center rounded-full border border-lp-champagne/40 text-lp-champagne">
@@ -709,7 +709,7 @@ export const LandingPage = () => {
                 href="#demonstracoes"
                 className="mt-7 inline-flex items-center gap-1.5 text-sm font-semibold text-lp-champagne transition-colors duration-200 hover:text-lp-offwhite"
               >
-                Ver todas as demonstra??es
+                Ver todas as demonstrações
                 <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
               </a>
             </MotionReveal>
@@ -718,7 +718,7 @@ export const LandingPage = () => {
               <div
                 className="flex gap-2 overflow-x-auto pb-1 lp-scrollbar-none"
                 role="group"
-                aria-label="Escolher exemplo de personaliza??o"
+                aria-label="Escolher exemplo de personalização"
               >
                 {personalizationExamples.map((example) => {
                   const isActive = example.id === activeExampleId;
@@ -802,15 +802,15 @@ export const LandingPage = () => {
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1 text-[11px] font-semibold text-lp-charcoal transition-colors duration-200 hover:text-lp-champagne-ink"
                   >
-                    Abrir p?gina real
+                    Abrir página real
                     <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
                   </a>
                 </div>
               </div>
 
               <p className="mt-3 text-[10px] leading-relaxed text-lp-offwhite/55">
-                Exemplo de identidade com dados das p?ginas de demonstra??o. Cada estabelecimento
-                mant?m suas pr?prias informa??es.
+                Exemplo de identidade com dados das páginas de demonstração. Cada estabelecimento
+                mantém suas próprias informações.
               </p>
             </MotionReveal>
           </div>
